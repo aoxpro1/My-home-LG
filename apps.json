@@ -12,16 +12,16 @@
       "iconUri": "https://raw.githubusercontent.com/aoxpro1/My-home-LG/main/icon.png",
       "manifest": {
         "id": "com.user.myhome",
-        "version": "1.6.0",
+        "version": "1.7.0",
         "type": "web",
         "title": "My Home LG",
         "appDescription": "تطبيق My Home للتلفزيونات LG مروّتة",
         "iconUri": "https://raw.githubusercontent.com/aoxpro1/My-home-LG/main/icon.png",
         "sourceUrl": "https://github.com/aoxpro1/My-home-LG",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/aoxpro1/My-home-LG/releases/download/LG/com.user.myhome_1.6.0_all.ipk",
+        "ipkUrl": "https://github.com/aoxpro1/My-home-LG/releases/download/L/com.user.myhome_1.7.0_all.ipk",
         "ipkHash": {
-          "sha256": "820f93d8022e17a73fb778a7ce6dc549b2f16d72601c09d160ed9cc437df84f9"
+          "sha256": "34693106ee242d242f6e2a3df23bb7d748c7bd5b6fb3f96949fce1e7800eef9f"
         }
       },
       "pool": "main",
